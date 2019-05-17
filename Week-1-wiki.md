@@ -1,10 +1,14 @@
 ### Weekly Report for Remote Internship - Week 1
 
+***
+
 **Student Name**: Thogaru Himabindu
 
 **Mentor Name**:  Paryul Jain, Balamma Boya
 
 **Week of Internship** : **1**
+
+***
 
 **Activities**: Learnt Javascript and it's libraries thoroughly.Since it was first time to interact with simulator, i took time for the installation and understanding the project . Went into depth to design Html pages and styling them with css and graphic js.
 

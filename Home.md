@@ -6,7 +6,7 @@
 
 **Week of Internship** : **1**
 
-**Activities**: Learnt Javascript and it's libraries thoroughly.Since it was first time to interact with simulator, i took time for the installation and understanding the project . Went into depth of to design Html pages and styling them with css and graphic js.
+**Activities**: Learnt Javascript and it's libraries thoroughly.Since it was first time to interact with simulator, i took time for the installation and understanding the project . Went into depth to design Html pages and styling them with css and graphic js.
 
 **Issues/ Challenges** : Learning of a new framework and programming language.Understanding and implementing js in graphics Getting stuck on installation of correct version of java .
 

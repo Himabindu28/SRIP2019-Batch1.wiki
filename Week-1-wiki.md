@@ -4,7 +4,7 @@
 
 **Student Name**: Thogaru Himabindu
 
-**Mentor Name**:  Paryul Jain, Balamma Boya
+**Mentor Name**:  Paryul Jain, Balamma
 
 **Week of Internship** : **1**
 

@@ -10,9 +10,9 @@
 
 ***
 
-**Activities**: Learnt Javascript in deep .I am working on the project and successfully understood and implemented 40% of the project.
+**Activities**: Learnt Javascript in deep .I am working on the project and successfully understood and implemented half of the project.
 
-**Issues/ Challenges** : Adding the ccordinates and the slider and implementing js in graphics .
+**Issues/ Challenges** : Adding the co-ordinates and the slider and implementing js in graphics . 3d view of a figure is little difficult and should work on.
 
 **Targets Achieved** : The work hour is in line to how much effort i had put( 40 hrs) . Now js is easier to work on and will complete the whole project as soon as possible 
 
